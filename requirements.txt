@@ -1,0 +1,14 @@
+streamlit
+beautifulsoup4
+requests
+numpy
+scikit-learn
+transformers
+sentence-transformers
+qiskit
+qiskit-aer
+spacy
+nltk
+vaderSentiment
+duckduckgo-search
+pandas

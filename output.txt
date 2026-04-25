@@ -1,0 +1,12 @@
+Starting debug script...
+
+=== NLP Scores with doc_texts ===
+Similarities: [0.42404406 0.39151937 0.         0.48282234]
+
+=== NLP Scores with candidates ===
+Similarities: [0. 0. 0. 0.]
+
+=== Quantum Scores ===
+Quantum with docs: [np.float64(0.587), np.float64(0.401), np.float64(0.001), np.float64(0.532)]
+Quantum with candidates: [np.float64(0.219), np.float64(0.111), np.float64(0.017), np.float64(0.13)]
+Debug script finished.
